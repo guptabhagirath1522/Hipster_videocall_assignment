@@ -1,45 +1,103 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
+# Flutter/Dart Files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+lib/generated_plugin_registrant.dart
 
-# IntelliJ related
+# IDE Files
+.vscode/
+.idea/
 *.iml
 *.ipr
 *.iws
-.idea/
 
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
 
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
-.dart_tool/
-.flutter-plugins-dependencies
-.pub-cache/
-.pub/
-/build/
-/coverage/
+# Android Files
+android/app/build/
+android/build/
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/app/src/main/java/io/flutter/plugins/
+android/*.jks
+android/*.keystore
+android/key.properties
 
-# Symbolication related
-app.*.symbols
+# iOS Files
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/flutter_export_environment.sh
+ios/.symlinks/
+ios/Podfile.lock
 
-# Obfuscation related
-app.*.map.json
+# Web Files
+web/icons/
+web/favicon.png
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# Windows Files
+windows/flutter/ephemeral/
+
+# macOS Files
+macos/Flutter/ephemeral/
+
+# Linux Files
+linux/flutter/ephemeral/
+
+# Coverage and Test Files
+coverage/
+test_driver/
+integration_test/
+
+# Log Files
+*.log
+
+# Sensitive Information
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# API Keys and Secrets
+google-services.json
+GoogleService-Info.plist
+
+# Backup Files
+*.backup
+*.bak
+*.swp
+*.tmp
+
+# Build Artifacts
+*.apk
+*.ipa
+*.aab
+
+# Analysis Files
+analysis_options_custom.yaml
+.flutter-devtools
+
+# Deployment Guides (often contain sensitive info)
+DEPLOYMENT_GUIDE.md
+
+# Agora temp files
+agora_rtc_engine/

@@ -116,41 +116,11 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                 const SizedBox(height: 8),
 
                 Text(
-                  'Sign in to start your video calls',
+                  'Sign in to your account',
                   style: Theme.of(
                     context,
                   ).textTheme.bodyLarge?.copyWith(color: Colors.grey[600]),
                   textAlign: TextAlign.center,
-                ),
-                const SizedBox(height: 48),
-
-                // Demo credentials info
-                Container(
-                  padding: const EdgeInsets.all(16),
-                  decoration: BoxDecoration(
-                    color: Colors.blue.shade50,
-                    borderRadius: BorderRadius.circular(8),
-                    border: Border.all(color: Colors.blue.shade200),
-                  ),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        'Demo Credentials:',
-                        style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          fontWeight: FontWeight.bold,
-                          color: Colors.blue.shade700,
-                        ),
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        'Email: eve.holt@reqres.in\nPassword: cityslicka',
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: Colors.blue.shade600,
-                        ),
-                      ),
-                    ],
-                  ),
                 ),
                 const SizedBox(height: 24),
 
@@ -217,15 +187,20 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                           ),
                   ),
                 ),
-                const SizedBox(height: 24),
+                const SizedBox(height: 16),
 
-                // Alternative credentials
-                TextButton(
-                  onPressed: () {
-                    _emailController.text = 'test@example.com';
-                    _passwordController.text = 'password';
-                  },
-                  child: const Text('Use test credentials'),
+                // Forgot password link
+                Center(
+                  child: TextButton(
+                    onPressed: () {
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        const SnackBar(
+                          content: Text('Password reset feature coming soon!'),
+                        ),
+                      );
+                    },
+                    child: const Text('Forgot password?'),
+                  ),
                 ),
               ],
             ),
